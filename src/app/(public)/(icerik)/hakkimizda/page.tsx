@@ -37,6 +37,12 @@ export default function HakkimizdaPage() {
         teklif talepleri doğrudan panelinize düşer.
       </p>
       <p>
+        Gelen talepleri rezervasyona, kaporaya ve sözleşmeye çevirmek için
+        kardeş ürünümüz <a href="https://www.davetpro.com">DavetPro</a>{" "}
+        ile çalışabilirsiniz; ayrıntılar{" "}
+        <Link href="/mekan-sahipleri">mekan sahipleri sayfasında</Link>.
+      </p>
+      <p>
         <Link href="/kayit?tur=mekan-sahibi">Mekanınızı ücretsiz ekleyin →</Link>
       </p>
 

@@ -36,6 +36,7 @@ export async function Footer() {
 
         <FooterColumn title="Kurumsal">
           <FooterLink href="/kayit?tur=mekan-sahibi">Mekanını Ekle</FooterLink>
+          <FooterLink href="/mekan-sahipleri">Mekan Sahipleri İçin</FooterLink>
           <FooterLink href="/hakkimizda">Hakkımızda</FooterLink>
           <FooterLink href="/iletisim">İletişim</FooterLink>
           <FooterLink href="/gizlilik">Gizlilik Politikası</FooterLink>
@@ -46,7 +47,12 @@ export async function Footer() {
       <div className="border-t">
         <div className="container-page flex flex-col gap-2 py-6 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} {SITE.name}. Tüm hakları saklıdır.</p>
-          <p>Türkiye&apos;nin davet mekanı rehberi</p>
+          <p>
+            Mekan yönetimi:{" "}
+            <a href="https://www.davetpro.com" className="transition-colors hover:text-foreground">
+              DavetPro düğün salonu programı
+            </a>
+          </p>
         </div>
       </div>
     </footer>
