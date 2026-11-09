@@ -88,7 +88,7 @@ export default async function BlogPostPage(
           </ol>
         </nav>
 
-        <article className="mx-auto max-w-[68ch]">
+        <article>
           <header>
             {post.published_at ? (
               <p className="text-sm text-muted-foreground">{formatDate(post.published_at)}</p>
@@ -102,12 +102,12 @@ export default async function BlogPostPage(
           </header>
 
           {post.cover_image_url ? (
-            <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-xl bg-muted">
+            <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-xl bg-muted lg:aspect-[21/9]">
               <Image
                 src={post.cover_image_url}
                 alt=""
                 fill
-                sizes="(min-width: 1024px) 780px, 100vw"
+                sizes="(min-width: 1280px) 1216px, 100vw"
                 priority
                 className="object-cover"
               />
