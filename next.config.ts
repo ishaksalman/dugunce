@@ -2,6 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
+    // Vercel Hobby'de ayda 5K görsel dönüşümü var ve doldu; görseller zaten Supabase/Unsplash CDN'inden
+    // geliyor, Vercel'in yeniden işlemesine gerek yok. Ana bilgisayar listesi yine de izinli kaynakları belgeler.
+    unoptimized: true,
     remotePatterns: [
       // Supabase Storage — gerçek mekan görselleri buradan servis edilir.
       { protocol: "https", hostname: "*.supabase.co", pathname: "/storage/v1/object/public/**" },
@@ -11,7 +14,6 @@ const nextConfig: NextConfig = {
       // Rehber (blog) kapak görselleri — Unsplash CDN.
       { protocol: "https", hostname: "images.unsplash.com" },
     ],
-    formats: ["image/avif", "image/webp"],
   },
   // Güvenlik başlıkları. CSP, gerçek üçüncü taraf listesi netleşince eklenecek.
   async headers() {
